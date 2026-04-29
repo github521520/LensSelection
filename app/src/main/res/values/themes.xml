@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 基础主题。实际配色由 Jetpack Compose 的 LensAppTheme 管理。
+         此处提供一个非 Compose 栈（Activity 启动动画、系统对话框）能识别的 Material 主题占位。 -->
+    <style name="Theme.LensSelection" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/brand_primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@android:color/white</item>
+    </style>
+</resources>

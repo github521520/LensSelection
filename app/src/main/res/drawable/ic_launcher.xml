@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 备用启动图标（旧 API 无 adaptive-icon 时使用）。
+     本项目 minSdk 26，已通过 mipmap-anydpi-v26/ic_launcher.xml 提供适配图标。
+     这里提供一份与前景相同的 vector 作为 fallback。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#0D47A1"
+        android:pathData="M0,0 L108,0 L108,108 L0,108 Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M54,29 A25,25 0 1,0 54.01,29 Z"/>
+    <path android:fillColor="#0D47A1"
+        android:pathData="M54,36 A18,18 0 1,0 54.01,36 Z"/>
+    <path android:fillColor="#FF9800"
+        android:pathData="M54,44 A10,10 0 1,0 54.01,44 Z"/>
+</vector>
